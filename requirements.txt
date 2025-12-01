@@ -1,0 +1,6 @@
+streamlit
+opencv-python
+numpy
+streamlit-webrtc
+# Tambahkan versi spesifik jika error berlanjut, misalnya:
+# opencv-python==4.8.0.74
